@@ -1,0 +1,61 @@
+{
+    "name": "pollora/ai",
+    "description": "Laravel integration of the Pollora AI stack: shared model gateway on laravel/ai, adi agents, AI Visibility, content abilities and MCP",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "wordpress",
+        "pollora",
+        "ai",
+        "laravel-ai",
+        "mcp"
+    ],
+    "authors": [
+        {
+            "name": "Amphibee",
+            "email": "contact@amphibee.fr"
+        }
+    ],
+    "require": {
+        "php": "^8.3"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.22",
+        "pestphp/pest": "^3.8",
+        "phpstan/phpstan": "^2.1",
+        "pollora/harness": "^0.1.53"
+    },
+    "suggest": {
+        "pollora/adi": "Autonomous AI agents and missions",
+        "pollora/ai-visibility-core": "llms.txt, Markdown twins and AI discovery files served by the Laravel router",
+        "pollora/content-abilities": "Content abilities configured in code",
+        "pollora/oauth-server": "OAuth 2.1 protection for the laravel/mcp server"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pollora\\Ai\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Pollora\\Ai\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "phpstan": "phpstan analyse",
+        "lint": "pint",
+        "lint:check": "pint --test",
+        "qa": "@php vendor/bin/pollora-qa check",
+        "qa:fast": "@php vendor/bin/pollora-qa check --fast"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
