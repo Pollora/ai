@@ -24,7 +24,7 @@
         "laravel/pint": "^1.22",
         "pestphp/pest": "^3.8",
         "phpstan/phpstan": "^2.1",
-        "pollora/harness": "^0.1.53"
+        "pollora/harness": "^0.1.60"
     },
     "suggest": {
         "pollora/adi": "Autonomous AI agents and missions",
